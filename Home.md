@@ -6,7 +6,7 @@ Maze je singleplayerová adveture/puzzle hra, ve které hráč prochází přede
 Hráč ovládá svůj charakter z pohledu první osoby pomocí klávesnice a myši.
 
 ## Grafika
-3D low-poly - Vzhledem se chceme přilížit například hře Firewatch.
+3D low-poly - Vzhledem se chceme přiblížit například hře [Firewatch](https://store.steampowered.com/app/383870/Firewatch/).
 
 ## Dokumentace
 * [Koncept](https://gitlab.fel.cvut.cz/b201_b4b39hry/team05/-/blob/master/hry_reports/Concept.pdf)
